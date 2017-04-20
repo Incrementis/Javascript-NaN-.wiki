@@ -14,7 +14,7 @@ The origin for that lies in the [IEEE floating point standards](http://standards
 Javascript offers the [_**isNaN()**_](https://www.w3schools.com/jsref/jsref_isNaN.asp) function to check if a value is _**NaN**_. Nevertheless the function has its flaws. It returns a _**true**_ for some values which are not _**NaN**_ and these are e.g. _**strings**_, [_**undefined**_](https://www.w3schools.com/jsref/jsref_undefined.asp), an empty object or a not empty object.
 
 
-Luckily there is a workaround for the testing by writing a own code which as an example can be found in the "**NaN.js**" file as the  _**check_if_NaN()**_ function. 
+Luckily there is a workaround for the testing by writing an own code which as an example can be found in the "**NaN.js**" file as the  _**check_if_NaN()**_ function. 
 
 
 ## Content
