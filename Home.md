@@ -19,7 +19,7 @@ Luckily there is a workaround for the testing by writing an own code which as an
 
 ## Content
 
-The user interaction part should looks like the content as seen below by starting "**index.html**" in a web browser.
+The user interaction part should look like the content as seen below by starting "**index.html**" in a web browser.
 <br>
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-NaN-/blob/master/wiki_images/Figure1.jpg?raw=true)
 <br>
