@@ -1,5 +1,9 @@
 # Welcome to the Javascript-NaN- wiki!
 
+<sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
+
+***
+
 [_**NaN**_](https://www.w3schools.com/jsref/jsref_nan.asp) in Javascript is the shortcut for "**Not a number**". It tells if a value is an undefined or unrepresentable number.
 
 Testing NaN value is not easy, because
