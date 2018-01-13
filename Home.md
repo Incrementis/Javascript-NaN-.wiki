@@ -3,7 +3,7 @@
 <sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
 
 [:arrow_backward: PREVIOUS PROJECT](https://github.com/Incrementis/Javascript-bitwise-operations-with-string-inputs-/wiki)|
-[NEXT PROJECT  :arrow_forward: ](https://github.com/Incrementis/Javascript-valueOf-and-toString-)
+[NEXT PROJECT  :arrow_forward: ](https://github.com/Incrementis/Javascript-valueOf-and-toString-/wiki)
 ***
 
 [_**NaN**_](https://www.w3schools.com/jsref/jsref_nan.asp) in Javascript is the shortcut for "**Not a number**". It tells if a value is an undefined or unrepresentable number.
